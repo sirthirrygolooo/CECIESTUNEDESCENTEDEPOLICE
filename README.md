@@ -10,8 +10,8 @@ Pour déployer et tester ce plugin sur votre terminal :
 
 ```bash
 # Cloner le dépôt
-git clone [https://github.com/](https://github.com/)<votre_organisation>/<votre_repo>.git
-cd <votre_repo>
+git clone https://github.com/sirthirrygolooo/CECIESTUNEDESCENTEDEPOLICE.git
+cd CECIESTUNEDESCENTEDEPOLICE
 
 # Installer les dépendances Python
 pip install -r requirements.txt
